@@ -1,0 +1,7 @@
+{
+  "name": "人体抓住绳索",
+  "description": "A real-time interactive art piece that extracts human body contours using computer vision and renders them over a dynamic gradient background.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
